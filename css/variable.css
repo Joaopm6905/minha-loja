@@ -1,0 +1,10 @@
+:root {
+    --primary: #f97316;
+    --primary-dark: #ea580c;
+    --dark: #030712;
+    --light: #ffffff;
+    --font-main: 'Inter', sans-serif;
+    --container-width: 1200px;
+    --header-height: 80px;
+    --transition: all 0.3s ease;
+}
